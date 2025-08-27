@@ -1,16 +1,47 @@
-## Hi there 👋
+# 👋 Hi, I'm Shivanshu Pauskar  
 
-<!--
-**ShivanshuPauskar/ShivanshuPauskar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Aspiring Software Developer | AI & ML Enthusiast**  
+🎓 3rd Year CSE (AI & ML) @ VIT-AP University  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 🌱 Specialization: **Artificial Intelligence & Machine Learning**  
+- ⚡ Skilled in **C, C++, Python, Java**  
+- 🌐 Web Development: **HTML, CSS, JavaScript, Flask, APIs**  
+- ☁️ Cloud: **AWS**  
+- 🎯 Always exploring how **AI + Software** can solve real-world problems  
+
+---
+
+## 🛠️ Projects
+
+### 🔹 [AI Interview Generator & Mock Simulator](https://github.com/ShivanshuPauskar/ai-interview-generator-and-mock-simulator)  
+AI-powered platform to generate categorized interview questions with answer toggles, helping students prepare effectively.  
+
+### 🔹 [Python Hangman Game](https://github.com/ShivanshuPauskar/python-hangman-game)  
+A fun Python-based CLI game showcasing core programming logic and string manipulation.  
+
+### 🔹 [HTML & CSS Mini Projects](https://github.com/ShivanshuPauskar/html-css-mini-projects)  
+Collection of small front-end projects (login page, forms, flexbox, responsive designs).  
+
+### 🔹 [Sustainable Cart (Extension)](https://github.com/idfcLeo/sustainable_cart)  
+Chrome extension that analyzes your **Amazon cart** using **Gemini + SerpAPI**, scores products for eco-friendliness 🌍, and suggests sustainable alternatives with reasons.  
+
+---
+
+## 📊 GitHub Stats
+![Shivanshu's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ShivanshuPauskar&show_icons=true&theme=tokyonight)  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ShivanshuPauskar&layout=compact&theme=tokyonight)  
+
+---
+
+## 🎵 Outside of Code
+- 🎶 DHH Music  
+- 📖 Manga & Anime  
+- ☕ Late-night coding + exploring AI  
+
+---
+
+## 📫 Connect With Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/shivanshu-pauskar-6535282a8)  
