@@ -43,7 +43,6 @@ Chrome extension that analyzes your **Amazon cart** using **Gemini + SerpAPI**, 
 
 ---
 
-## 📫 Connect With Me  
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shivanshu%20Pauskar-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivanshu-pauskar-6535282a8)  
-[![Gmail](https://img.shields.io/badge/Gmail-shivanshupaushkar2005%40gmail.com-red?logo=gmail&logoColor=white)](mailto:shivanshupaushkar2005@gmail.com)  
+## 📫 Reach Me  
+📧 Email: shivanshupaushkar02@gmail.com  
+💼 LinkedIn: [linkedin.com/in/shivanshu-pauskar-6535282a8](https://www.linkedin.com/in/shivanshu-pauskar-6535282a8)  
