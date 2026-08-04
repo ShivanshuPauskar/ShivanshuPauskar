@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Shivanshu Pauskar  
 
 💻 **Aspiring Software Developer | AI & ML Enthusiast**  
-🎓 3rd Year CSE (AI & ML) @ VIT-AP University  
+🎓 4th Year CSE (AI & ML) @ VIT-AP University  
 
 ---
 
