@@ -112,13 +112,14 @@ Chrome extension developed as a sustainability-focused project that analyzes pro
 
 ## 📊 GitHub Stats
 
+## 📊 GitHub Stats
+
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShivanshuPauskar&theme=tokyonight" />
 </p>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ShivanshuPauskar&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ShivanshuPauskar&theme=tokyonight" />
 </p>
 ---
 
